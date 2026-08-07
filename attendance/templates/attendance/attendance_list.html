@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}All Attendance{% endblock title %}
+
+{% block content %}
+
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Class</th>
+      <th scope="col">Term</th>
+      <th scope="col">Teacher</th>
+    </tr>
+  </thead>
+  <tbody>
+  {% for attendance in attendance_list %}
+    <tr>
+      <th scope="row">{{ forloop.counter }}</th>
+      <td><a href="{% url 'attendance-detail' attendance.id %}">{{ attendance.school_class }}</a></td>
+      <td>{{ attendance.term }}</td>
+      <td>{{ attendance.teacher }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+
+
+
+{% endblock content %}

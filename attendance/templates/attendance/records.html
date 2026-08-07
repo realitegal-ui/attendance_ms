@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block title %}Attendance Records{% endblock title %}
+
+{% block content %}
+
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Attendance</th>
+      <th scope="col">Student</th>
+      <th scope="col">Status</th>
+      <th scope="col">Remarks</th>
+    </tr>
+  </thead>
+  <tbody>
+  {% for record in records %}
+    <tr>
+      <th scope="row">{{ forloop.counter }}</th>
+      <td>{{ record.attendance }}</td>
+      <td>{{ record.student }}</td>
+      <td>{{ record.status }}</td>
+      <td>{{ record.remarks }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+
+
+
+{% endblock content %}

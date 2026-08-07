@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ attendance.school_class }} Attendance{% endblock title %}
+{% block content %}
+<p>{{ attendance.school_class }}</p>
+<p>{{ attendance.term }} Term</p>
+<p>{{ attendance.date }}</p>
+<p>{{ attendance.teacher }}</p>
+{% endblock content %}
