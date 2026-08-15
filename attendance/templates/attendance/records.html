@@ -18,10 +18,14 @@
   {% for record in records %}
     <tr>
       <th scope="row">{{ forloop.counter }}</th>
-      <td>{{ record.attendance }}</td>
+      <td><a href="{% url 'record-detail' record.id %}">{{ record.attendance }}</a></td>
       <td>{{ record.student }}</td>
       <td>{{ record.status }}</td>
       <td>{{ record.remarks }}</td>
+      <td><a href="{% url 'record-update' record.id %}">Edit</a> |
+          <a href="{% url 'record-delete' record.id %}">Delete</a>
+        </td>
+
     </tr>
   {% endfor %}
   </tbody>

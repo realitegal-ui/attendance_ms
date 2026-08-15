@@ -4,7 +4,7 @@
 <h1>Welcome to our Attendance Management System</h1>
 <p><small>Track and record the attendance of your students.</small></p>
 {% if user.is_authenticated %}
-<p><a href="{% url 'attendance' %}">Mark Attendance</a></p>
+<p><a href="{% url 'record-create' %}">Mark Attendance</a></p>
 {% else %}
 <p><a href="{% url 'login' %}">Mark Attendance</a></p>
 {% endif %}

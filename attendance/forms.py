@@ -7,7 +7,17 @@ class AttendanceCreationForm(forms.ModelForm):
         model = Attendance
         fields = ['school_class', 'term', 'date', 'teacher']
 
+class AttendanceChangeForm(forms.ModelForm):
+    class Meta:
+        model = Attendance
+        fields = ['school_class', 'term', 'date', 'teacher']
+
 class AttendanceRecordCreationForm(forms.ModelForm):
+    class Meta:
+        model = AttendanceRecord
+        fields = ['attendance', 'student', 'status', 'remarks']
+
+class AttendanceRecordChangeForm(forms.ModelForm):
     class Meta:
         model = AttendanceRecord
         fields = ['attendance', 'student', 'status', 'remarks']

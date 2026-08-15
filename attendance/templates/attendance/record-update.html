@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block title %}Edit Attendance Record{% endblock title %}
+
+{% block content %}
+
+<form method='post'>
+{% csrf_token %}
+{{ form.as_p }}
+<button type="submit">Update</button>
+</form>
+
+{% endblock content %}

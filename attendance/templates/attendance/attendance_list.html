@@ -20,11 +20,13 @@
       <td><a href="{% url 'attendance-detail' attendance.id %}">{{ attendance.school_class }}</a></td>
       <td>{{ attendance.term }}</td>
       <td>{{ attendance.teacher }}</td>
+      <td><a href="{% url 'attendance-update' attendance.id %}">Edit</a> |
+          <a href="{% url 'attendance-delete' attendance.id %}">Delete</a>
+          </td>
+
     </tr>
   {% endfor %}
   </tbody>
 </table>
-
-
 
 {% endblock content %}

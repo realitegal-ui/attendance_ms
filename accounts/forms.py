@@ -10,8 +10,3 @@ class CustomUserCreationForm(UserCreationForm):
         fields = ("email",)
 
 
-class CustomUserChangeForm(UserChangeForm):
-
-    class Meta:
-        model = CustomUser
-        fields = ("email",)
